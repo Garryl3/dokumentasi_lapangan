@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-/// Tampilan saat galeri belum memiliki foto.
 class EmptyState extends StatelessWidget {
   const EmptyState({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Center(
@@ -24,8 +24,7 @@ class EmptyState extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              'Ketuk tombol + untuk mengambil foto dari kamera '
-              'atau memilih foto dari galeri.',
+              'Ketuk tombol + untuk mengambil foto dari kamera atau memilih foto dari galeri.',
               textAlign: TextAlign.center,
             ),
           ],

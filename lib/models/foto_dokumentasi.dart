@@ -1,13 +1,9 @@
-/// Model data untuk satu foto dokumentasi lapangan.
-///
-/// [pathFoto] adalah path berkas foto hasil tangkapan kamera atau
-/// pilihan dari galeri. Pada pertemuan ini foto hanya dikelola di
-/// dalam state; penyimpanan permanen dibahas pada pertemuan berikutnya.
 class FotoDokumentasi {
   final String id;
   final String pathFoto;
   final String judul;
   final DateTime waktuAmbil;
+
   const FotoDokumentasi({
     required this.id,
     required this.pathFoto,
@@ -28,13 +24,12 @@ class FotoDokumentasi {
       waktuAmbil: sekarang,
     );
   }
+
   static String _formatTanggal(DateTime waktu) {
     String dua(int nilai) => nilai.toString().padLeft(2, '0');
-    return '${dua(waktu.day)}-${dua(waktu.month)}-${waktu.year} '
-        '${dua(waktu.hour)}:${dua(waktu.minute)}';
+    return '${dua(waktu.day)}-${dua(waktu.month)}-${waktu.year} ${dua(waktu.hour)}:${dua(waktu.minute)}';
   }
 
-  /// Copy with untuk update sebagian, misalnya mengganti judul.
   FotoDokumentasi copyWith({
     String? id,
     String? pathFoto,
